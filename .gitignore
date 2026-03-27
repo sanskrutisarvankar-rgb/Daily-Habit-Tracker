@@ -1,0 +1,26 @@
+# Root .gitignore for Habit Tracker project
+
+# IDE and System Files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+
+# Frontend (React)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/*.local
+
+# Backend (Spring Boot/Maven)
+backend/target/
+backend/*.class
+backend/*.jar
+backend/*.war
+backend/data/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.env
+
+# Root level
+.env
